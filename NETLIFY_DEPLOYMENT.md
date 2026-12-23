@@ -6,7 +6,7 @@ This guide will help you deploy the Sukoon Frontend to a new Netlify account.
 
 1. A Netlify account (sign up at https://app.netlify.com)
 2. Git repository (GitHub, GitLab, or Bitbucket)
-3. Node.js 18+ installed locally (for testing)
+3. Node.js 22 installed locally (for testing)
 
 ## Step 1: Prepare Your Repository
 
@@ -35,7 +35,7 @@ This guide will help you deploy the Sukoon Frontend to a new Netlify account.
    - Netlify should auto-detect the settings from `netlify.toml`:
      - **Build command**: `npm install --legacy-peer-deps && npm run build`
      - **Publish directory**: `public`
-     - **Node version**: 18
+     - **Node version**: 22
 
 4. **Deploy**
    - Click "Deploy site"
@@ -94,7 +94,7 @@ Currently, the Strapi API credentials are hardcoded in `gatsby-config.js`. If yo
 The project uses:
 - **Build command**: `npm install --legacy-peer-deps && npm run build`
 - **Publish directory**: `public`
-- **Node version**: 18
+- **Node version**: 22
 
 These settings are configured in `netlify.toml` and will be automatically detected by Netlify.
 
