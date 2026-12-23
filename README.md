@@ -13,7 +13,7 @@ Marketing and content website for [Sukoon Health](https://sukoonhealth.com/), a 
 | Framework | [Gatsby](https://www.gatsbyjs.com/) | 5.x |
 | UI library | [React](https://react.dev/) | 18.x |
 | Language | JavaScript (ES6+) | — |
-| Node.js | 18+ (Netlify build) / 19.x (local) | — |
+| Node.js | 22 (Netlify build and local) | — |
 
 ### Styling
 
@@ -154,7 +154,7 @@ sukoon/
 
 ### Prerequisites
 
-- Node.js 18+ (18 recommended for parity with Netlify builds)
+- Node.js 22 (matches Netlify builds)
 - npm
 
 ### Install & Run
@@ -214,7 +214,7 @@ refreshes. Never configure browser-prefixed Strapi or LeadSquared credentials.
 - **Platform:** Netlify
 - **Build command:** `npm install --legacy-peer-deps && npm run build`
 - **Publish directory:** `public`
-- **Node version:** 18
+- **Node version:** 22
 - **Production URL:** https://sukoonhealth.com/
 
 Pushes to the main branch trigger automatic deploys. Pull requests get preview deployments.

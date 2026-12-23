@@ -1322,11 +1322,12 @@ exports.onPostBuild = async ({ reporter, store }) => {
     netlifyLines.push(`${r.fromPath}  ${r.toPath}  ${status}${force}`);
     pushAws(r.fromPath, r.toPath, r.isPermanent);
   });
-  netlifyLines.push("/*  /index.html  200");
+  // No "/*" catch-all: gatsby-adapter-netlify appends the /api function routes after
+  // these lines, and Netlify uses the first match. Unknown URLs get the 404 page.
   const redirectsOut = path.join(__dirname, "public", "_redirects");
   fs.writeFileSync(redirectsOut, netlifyLines.join("\n"), "utf-8");
   reporter.info(
-    `Wrote ${netlifyLines.length} Netlify redirect lines to public/_redirects (incl. SPA fallback)`
+    `Wrote ${netlifyLines.length} Netlify redirect lines to public/_redirects`
   );
 
   const awsOut = path.join(__dirname, "public", "aws-redirects.json");
