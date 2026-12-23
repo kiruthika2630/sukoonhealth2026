@@ -1,0 +1,78 @@
+.bengaluru-hospital .therapists-review-inner img {
+  flex-shrink: 0;
+}
+
+.bengaluru-hospital .bengaluru-conditions-grid,
+.bengaluru-hospital .bengaluru-sign-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.bengaluru-hospital .bengaluru-condition-card,
+.bengaluru-hospital .bengaluru-sign-list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  height: 100%;
+  color: var(--color-primary);
+}
+.bengaluru-hospital .bengaluru-condition-card {
+  justify-content: space-between;
+}
+.bengaluru-hospital .bengaluru-condition-card:hover {
+  border-color: var(--color-brand);
+  box-shadow: var(--shadow-md);
+}
+.bengaluru-hospital :is(.bengaluru-condition-card, .bengaluru-sign-list) .icon {
+  flex-shrink: 0;
+  color: var(--color-brand);
+}
+.bengaluru-hospital .bengaluru-facility-video {
+  max-width: 900px;
+  margin: 32px auto 0;
+}
+.bengaluru-hospital .bengaluru-care-quote {
+  background: var(--therapists-mint);
+  padding-block: 50px;
+  font: 600 var(--fs-h3)/var(--lh-h3) var(--font-sans);
+}
+.bengaluru-hospital .therapists-card > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.bengaluru-hospital .bengaluru-gallery-card figcaption,
+.bengaluru-hospital .bengaluru-care-feature-copy {
+  text-align: center;
+  padding: 20px;
+  font: 600 var(--fs-h4)/var(--lh-h4) var(--font-sans);
+}
+.bengaluru-hospital .bengaluru-care-feature-copy h3 {
+  margin: 0;
+  font: inherit;
+}
+.bengaluru-hospital .bengaluru-sign-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 960px;
+  margin-inline: auto;
+}
+.bengaluru-hospital .bengaluru-sign-list li {
+  border-radius: var(--r-lg);
+  background: var(--therapists-mint);
+}
+.bengaluru-hospital .bengaluru-sign-list li:last-child {
+  grid-column: 1 / -1;
+}
+@media (max-width: 1023px) {
+  .bengaluru-hospital .bengaluru-conditions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .bengaluru-hospital .bengaluru-conditions-grid,
+  .bengaluru-hospital .bengaluru-sign-list {
+    grid-template-columns: 1fr;
+  }
+}

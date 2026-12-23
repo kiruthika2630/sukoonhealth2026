@@ -1,0 +1,32 @@
+.sukoon-page-section {
+  --sukoon-section-padding: 72px;
+  margin: 0;
+  padding-block: var(--sukoon-section-padding);
+  padding-inline: 0;
+}
+
+.sukoon-page-container {
+  --sukoon-container-max: 1440px;
+  --sukoon-container-gutter: 80px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--sukoon-container-max);
+  margin-inline: auto;
+  padding-inline: var(--sukoon-container-gutter);
+}
+
+@media (max-width: 1199px) {
+  .sukoon-page-container {
+    --sukoon-container-gutter: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sukoon-page-section {
+    --sukoon-section-padding: 48px;
+  }
+
+  .sukoon-page-container {
+    --sukoon-container-gutter: 20px;
+  }
+}

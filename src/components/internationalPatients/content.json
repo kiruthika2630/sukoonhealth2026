@@ -1,0 +1,59 @@
+{
+  "intro": "Our commitment to transcend borders has enabled us to care for patients from Russia, US, UK, the Gulf and beyond. From first interactions to onboarding protocols, our team will be there with you every step of the way.",
+  "services": [
+    {
+      "title": "Free First Consultation",
+      "body": "Recover from <a href=\"/rehabilitation-services/alcohol-deaddiction/\">addictive</a> and <a href=\"/mental-health-consultation/mental-health-counselling-services/\">psychiatric</a> mental health conditions under the supervision of our expert <a href=\"/our-doctors/\">team</a> of psychiatrists, clinical psychologists, occupational therapists, social workers, doctors, art-based therapists, physiotherapists, and visiting consultants. We work towards drawing out your recovery journey with treatment strategies curated specially for you."
+    },
+    {
+      "title": "Personalized Care",
+      "body": "We have a dedicated floor for our female clients that makes sure to maintain female privacy. In addition to this, we also cater to personalised follow-up sessions to check with individual needs and recovery processes, along with personalised diet charts and preferences and recovery. Moreover, with a 1:1 nurse-to-patient ratio, your treatment and care will always be our top priority."
+    },
+    {
+      "title": "Best in Class Facilities",
+      "body": "With state-of-the-art <a href=\"/mental-health-consultation/mental-health-counselling-services/\">psychiatry</a> equipment, lush green gardens, engagement zones, exquisite cuisines and art therapy zones for personalised services, your recovery journey would be nothing short of an engaging session with progressive healing!<br/>Get a glimpse of what your stay at our international mental health hospital would be like."
+    }
+  ],
+  "amenitiesIntro": "Sukoon's International Patient Services team works dedicatedly towards providing you with a safe and effective medical journey. Be it your onboarding process, consultation, family accommodation or the meticulous elements of your recovery programme, we ensure that nothing obstructs your path to good health.",
+  "amenities": [
+    "Detailed video consultation with expert psychologists before arrival",
+    "Assistance with Visa Services",
+    "A dedicated international patient manager to take care of all your needs at the hospital, including administrative services",
+    "Concierge Desk at the dedicated International patient services lounge to arrange hotel/ guest house, travel within the city, and more.",
+    "Complimentary two-way airport transfers",
+    "Multiple payment options like cash, credit card or wire transfer.",
+    "Interpreters are available at the facility at all times"
+  ],
+  "family": "We hand-pick some of the best guest houses and hotels for your loved ones to stay alongside you while you are on your road to recovery. You can also choose from multiple safe and convenient options at reasonable budgets.",
+  "steps": [
+    {
+      "title": "Process",
+      "items": [
+        "General Enquiry",
+        "Medical opinion by psychiatrist",
+        "Visa assistance",
+        "Booking, Arrival",
+        "Consultation with doctors",
+        "Treatment",
+        "Sight seeing if medically allowed",
+        "Follow-up via video appointments"
+      ]
+    },
+    {
+      "title": "Checklist",
+      "items": [
+        "Quotation provided by Sukoon",
+        "Treatment plan provided by Sukoon",
+        "Photographs (passport size)"
+      ]
+    },
+    {
+      "title": "Documents needed",
+      "items": [
+        "Old Medical Reports",
+        "Visa",
+        "Passport"
+      ]
+    }
+  ]
+}

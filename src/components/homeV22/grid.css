@@ -1,0 +1,53 @@
+/* Bootstrap 5 grid mixins (MIT) compiled with Sukoon gutters and breakpoints. */
+.sk-home .row {
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 0;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: calc(-1 * var(--bs-gutter-y));
+  margin-right: calc(-0.5 * var(--bs-gutter-x));
+  margin-left: calc(-0.5 * var(--bs-gutter-x));
+  row-gap: 24px;
+}
+.sk-home .row > * {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-right: calc(var(--bs-gutter-x) * 0.5);
+  padding-left: calc(var(--bs-gutter-x) * 0.5);
+  margin-top: var(--bs-gutter-y);
+}
+@media (max-width: 767px) {
+  .sk-home .row {
+    --bs-gutter-x: 16px;
+    row-gap: 16px;
+  }
+  .sk-home .row > .half {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+}
+@media (min-width: 768px) {
+  .sk-home .row > .split {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+}
+@media (min-width: 1024px) {
+  .sk-home .row > .third {
+    flex: 0 0 auto;
+    width: 33.33333333%;
+  }
+  .sk-home .row > .two {
+    flex: 0 0 auto;
+    width: 50%;
+  }
+  .sk-home .row > .five {
+    flex: 0 0 auto;
+    width: 41.66666667%;
+  }
+  .sk-home .row > .seven {
+    flex: 0 0 auto;
+    width: 58.33333333%;
+  }
+}

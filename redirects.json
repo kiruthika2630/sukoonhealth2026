@@ -1,0 +1,334 @@
+[
+  {
+    "from": "/old-page-2",
+    "to": "/new-page-2",
+    "status": 301,
+    "force": true,
+    "comment": "Example redirect 2 - replace with your actual redirects"
+  },
+  {
+    "from": "/old-page-3",
+    "to": "/new-page-3",
+    "status": 301,
+    "force": true,
+    "comment": "Example redirect 3 - replace with your actual redirects"
+  },
+  {
+    "from": "/about",
+    "to": "/about-us",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect about page to about-us"
+  },
+  {
+    "from": "/contact",
+    "to": "/get-in-touch",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect contact to get-in-touch"
+  },
+  {
+    "from": "/services",
+    "to": "/psychiatric-services",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect services to psychiatric-services"
+  },
+  {
+    "from": "/old-blog/:slug",
+    "to": "/blog/:slug",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect old blog posts to new blog structure"
+  },
+  {
+    "from": "/old-blog/*",
+    "to": "/blog/:splat",
+    "status": 301,
+    "force": true,
+    "comment": "Wildcard redirect for old blog paths"
+  },
+  {
+    "from": "/locations/delhi",
+    "to": "/psychiatric-hospital-in-delhi",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect location page"
+  },
+  {
+    "from": "/locations/gurgaon",
+    "to": "/psychiatric-hospital-in-gurgaon/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect location page"
+  },
+  {
+    "from": "/treatment/:treatment",
+    "to": "/mental-health-consultation/:treatment",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect treatment pages to mental-health-consultation"
+  },
+  {
+    "from": "/old-article",
+    "to": "https://external-site.com/article",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect to external URL"
+  },
+  {
+    "from": "/blog/body-dysmorphic/",
+    "to": "/blog/body-dysmorphic-disorder-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect BDD blog slug to India-focused article"
+  },
+  {
+    "from": "/blog/anorexia-nervosa-blog/",
+    "to": "/blog/anorexia-nervosa-symptoms-prevention-treatment/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect anorexia nervosa blog slug to symptoms/prevention/treatment"
+  },
+  {
+    "from": "/blog/rtms/",
+    "to": "/blog/what-is-rtms-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect rTMS blog slug to India explainer"
+  },
+  {
+    "from": "/blog/understanding-psychosis-and-treatment-methods/",
+    "to": "/blog/understanding-psychosis-causes-and-treatments-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect psychosis treatment methods slug to India causes/treatments article"
+  },
+  {
+    "from": "/blog/obsessive-compulsive-disorder-vs-obsessive-compulsive-personality-disorder/",
+    "to": "/blog/ocd-vs-ocpd-disgnosis-and-treatment-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect OCD vs OCPD slug to India diagnosis/treatment article"
+  },
+  {
+    "from": "/blog/ocd-vs-ocpd-disgnosis-and-treatment-in-India/",
+    "to": "/blog/ocd-vs-ocpd-disgnosis-and-treatment-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Normalize OCD vs OCPD article slug to lowercase India"
+  },
+  {
+    "from": "/blog/ocd-vs-ocpd-disgnosis-and-treatment-in-India",
+    "to": "/blog/ocd-vs-ocpd-disgnosis-and-treatment-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Normalize OCD vs OCPD article slug to lowercase India (no trailing slash)"
+  },
+  {
+    "from": "/blog/bulimia-nervosa/",
+    "to": "/blog/bulimia-nervosa-treatment-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect bulimia nervosa slug to India treatment article"
+  },
+  {
+    "from": "/blog/eating-disorder/",
+    "to": "/blog/eating-disorder-treatment-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect eating disorder slug to India treatment article"
+  },
+  {
+    "from": "/blog/inpatient-vs-patient-alcohol-dependence-syndrome/",
+    "to": "/blog/inpatient-vs-outpatient-care-in-india-with-sukoon/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect inpatient vs patient alcohol dependence slug to inpatient vs outpatient care"
+  },
+  {
+    "from": "/blog/inpatient-vs-outpatient-care-in-India-with-Sukoon/",
+    "to": "/blog/inpatient-vs-outpatient-care-in-india-with-sukoon/",
+    "status": 301,
+    "force": true,
+    "comment": "Normalize inpatient vs outpatient article slug to lowercase"
+  },
+  {
+    "from": "/blog/inpatient-vs-outpatient-care-in-India-with-Sukoon",
+    "to": "/blog/inpatient-vs-outpatient-care-in-india-with-sukoon/",
+    "status": 301,
+    "force": true,
+    "comment": "Normalize inpatient vs outpatient article slug to lowercase (no trailing slash)"
+  },
+  {
+    "from": "/blog/signs-of-social-media-addiction-and-how-to-manage-it/",
+    "to": "/blog/how-to-manage-social-media-addiction-in-indian-teens/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect social media addiction signs slug to India teens article"
+  },
+  
+  {
+    "from": "/blog/common-ptsd-symptoms-and-how-to-cope/",
+    "to": "/blog/common-ptsd-symptoms-and-treatment-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect PTSD symptoms slug to India treatment article"
+  },
+  {
+    "from": "/blog/common-PTSD-symptoms-and-treatment-in-India/",
+    "to": "/blog/common-ptsd-symptoms-and-treatment-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Normalize PTSD article slug to lowercase"
+  },
+  {
+    "from": "/blog/common-PTSD-symptoms-and-treatment-in-India",
+    "to": "/blog/common-ptsd-symptoms-and-treatment-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Normalize PTSD article slug to lowercase (no trailing slash)"
+  },
+  {
+    "from": "/blog/idd/",
+    "to": "/blog/managing-intellectual-disability-in-indian-children/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect IDD slug to India children article"
+  },
+  {
+    "from": "/blog/cocaine-addiction-effects-symptoms-causes/",
+    "to": "/blog/cocaine-addiction-symptoms-causes-and-treatment-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect cocaine-addiction"
+  },
+  {
+    "from": "/blog/performance-enhancing-drugs/",
+    "to": "/blog/ped-usage-and-management-in-indian-sports/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect performance-enhancing-drugs slug to India sports article"
+  },
+  {
+    "from": "/blog/why-is-psychiatric-medication-important/",
+    "to": "/blog/importance-of-psychiatric-medication-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect why-is-psychiatric-medication-important slug to India article"
+  },
+  {
+    "from": "/blog/Importance-of-psychiatric-medication-in-India/",
+    "to": "/blog/importance-of-psychiatric-medication-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect mixed-case psychiatric medication slug to lowercase"
+  },
+  {
+    "from": "/blog/Importance-of-psychiatric-medication-in-India",
+    "to": "/blog/importance-of-psychiatric-medication-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect mixed-case psychiatric medication slug to lowercase"
+  },
+  {
+    "from": "/blog/understanding-drug-and-alcohol-addiction/",
+    "to": "/blog/break-free-from-drug-and-alcohol-addiction/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect understanding-drug-and-alcohol-addiction slug to India article"
+  },
+  {
+    "from": "/psychiatrist-in-delhi/",
+    "to": "/rehabilitation-centre-in-delhi/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect psychiatrist-in-delhi to rehabilitation-centre-in-delhi"
+  },
+  {
+    "from": "/blog/symptoms-and-causes-of-asperger-syndrome/",
+    "to": "/blog/aspergers-syndrome-awareness-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect old Asperger syndrome slug to awareness article"
+  },
+  {
+    "from": "/blog/symptoms-and-causes-of-asperger-syndrome",
+    "to": "/blog/aspergers-syndrome-awareness-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect old Asperger syndrome slug (no trailing slash)"
+  },
+  
+  {
+    "from": "/blog/inhalant-abuse/",
+    "to": "/blog/inhalant-abuse-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect inhalant abuse blog to India-focused article"
+  },
+  {
+    "from": "/blog/recognising-the-signs-and-symptoms-of-borderline-personality-disorder/",
+    "to": "/blog/borderline-personality-disorder-symptoms-disgnosis-and-treatment-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect borderline personality disorder blog to India-focused article"
+  },
+  {
+    "from": "/blog/substance-use-in-indian-teens/",
+    "to": "/blog/what-is-substance-use-in-indian-teens/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect substance-use-in-indian-teens to updated article"
+  },
+  {
+    "from": "/blog/substance-abuse-and-how-to-overcome-it/",
+    "to": "/blog/what-is-substance-use-in-indian-teens/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect substance-abuse-and-how-to-overcome-it to teens substance use article"
+  },
+ 
+  {
+    "from": "/blog/cbt/",
+    "to": "/blog/cbt-treatment-for-mental-health-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect CBT slug to India mental health article"
+  },
+  {
+    "from": "/blog/cbt-treatment-for-mental-health-in-India/",
+    "to": "/blog/cbt-treatment-for-mental-health-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Normalize CBT article slug to lowercase India"
+  },
+  {
+    "from": "/blog/cbt-treatment-for-mental-health-in-India",
+    "to": "/blog/cbt-treatment-for-mental-health-in-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Normalize CBT article slug to lowercase India (no trailing slash)"
+  },
+  {
+    "from": "/conditions/",
+    "to": "/disorders/",
+    "status": 301,
+    "force": true,
+    "comment": "Conditions hub moved to /disorders/"
+  },
+  {
+    "from": "/conditions",
+    "to": "/disorders/",
+    "status": 301,
+    "force": true,
+    "comment": "Conditions hub moved to /disorders/ (no trailing slash)"
+  },
+  {
+    "from": "/disorders/alcohol-deaddiction-centre-in-india/",
+    "to": "/disorders/alcohol-deaddiction-india/",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect old alcohol deaddiction centre slug to active disorder slug"
+  }
+]

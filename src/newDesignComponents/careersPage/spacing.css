@@ -1,0 +1,4 @@
+/* Section two only: compact statistics strip on every screen size. */
+.sukoon-page-section.careers-stats-section {
+  --sukoon-section-padding: 40px;
+}

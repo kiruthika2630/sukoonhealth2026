@@ -1,0 +1,50 @@
+/* Shared careers typography. All sizes are px; mobile is 768px and below. */
+.careers-section,
+.careers-title,
+.careers-heading,
+.careers-card-title,
+.careers-feature-title,
+.careers-body,
+.careers-small,
+.careers-label,
+.careers-metric,
+.careers-button {
+  font-family: "Figtree", sans-serif !important;
+}
+
+.careers-title,
+.careers-heading,
+.careers-card-title {
+  zoom: 1 !important;
+}
+.careers-feature-title { zoom: 1 !important; font-size: 30px; line-height: 38px; font-weight: 600; }
+.careers-title { font-size: clamp(26px, 3.05vw, 44px); line-height: 1.14; font-weight: 600; }
+.careers-title span { display: block; }
+.careers-heading {
+  font-size: 40px !important;
+  line-height: 44px !important;
+  white-space: normal !important;
+  font-weight: 700;
+  color: rgb(41, 63, 59);
+}
+.careers-heading-light { color: #ffffff; }
+.careers-card-title { font-size: 20px; line-height: 28px; font-weight: 600; }
+.careers-body { font-size: 16px; line-height: 30px; font-weight: 400; color: rgb(33, 33, 33); }
+.careers-body-light { color: #ffffff; }
+.careers-small { font-size: 14px; line-height: 22px; font-weight: 400; }
+.careers-label { font-size: 12px; line-height: 18px; font-weight: 600; }
+.careers-metric { font-size: 52px; line-height: 60px; font-weight: 600; }
+.careers-button { font-size: 16px !important; line-height: 24px; font-weight: 500; }
+
+@media (max-width: 768px) {
+  .careers-heading-break { display: none; }
+  .careers-feature-title { font-size: 24px; line-height: 32px; }
+  .careers-heading { font-size: 28px !important; line-height: 36px !important; }
+  .careers-card-title { font-size: 18px; line-height: 26px; }
+  .careers-body { font-size: 16px; line-height: 26px; }
+  .careers-small { font-size: 12px; line-height: 20px; }
+  .careers-label { font-size: 11px; line-height: 17px; }
+  .careers-metric { font-size: 40px; line-height: 48px; }
+  .careers-button { font-size: 14px !important; line-height: 22px; }
+}
+

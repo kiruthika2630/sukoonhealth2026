@@ -1,0 +1,140 @@
+{
+  "hero": {
+    "title": "Mental Health Experts Who Work As One",
+    "description": "Our team of psychiatrists, psychologists and therapists work together on one care plan for your recovery journey."
+  },
+  "intro": {
+    "title": "Meet Sukoon Health's Mental Health Experts",
+    "description": "Every stage of care calls for different mental health expertise. Meet the minds guiding assessment, treatment and recovery at Sukoon."
+  },
+  "cards": [
+    {
+      "title": "Psychiatrists",
+      "description": "Licensed medical doctors who diagnose and treat severe mental health conditions. They lead diagnosis, medication, monitoring and overall treatment plan.",
+      "href": "/mental-health-consultation/psychiatric-treatment-in-India/"
+    },
+    {
+      "title": "Addiction Psychiatrists",
+      "description": "Psychiatrists specialised in alcohol and substance dependence. They lead detox risk assessment, withdrawal medication and relapse-prevention planning.",
+      "href": "/rehabilitation-services/alcohol-deaddiction/"
+    },
+    {
+      "title": "Psychologists",
+      "description": "Trained specialists who assess thoughts, emotions and behaviour. They use evidence-based psychological therapies to help you recover.",
+      "href": "/mental-health-consultation/clinical-psychologists-in-india/"
+    },
+    {
+      "title": "Therapists",
+      "description": "Skilled mental health professionals use evidence-based therapies, including CBT, DBT and other structured approaches, to build healthier coping and emotional resilience",
+      "href": "/mental-health-consultation/mental-health-counselling-services/"
+    },
+    {
+      "title": "Child Psychiatrists",
+      "description": "Licensed medical doctors trained to diagnose mental health conditions in children. They tailor age-appropriate medication and monitoring to a growing mind.",
+      "href": "/psychiatric-services/children-teens-mental-health-services/"
+    },
+    {
+      "title": "Child Psychologists",
+      "description": "Specialists who assess emotional and behavioural concerns in children. Sessions are age-appropriate, gentle and family-inclusive.",
+      "href": "/psychiatric-services/children-teens-mental-health-services/"
+    },
+    {
+      "title": "Child Therapist",
+      "description": "Therapists trained in play, art and talk therapy for children. Every session builds trust before it builds change.",
+      "href": "/psychiatric-services/children-teens-mental-health-services/"
+    },
+    {
+      "title": "Couple Therapist",
+      "description": "Therapists who help partners rebuild communication and trust. Sessions address conflict, intimacy and shared decisions.",
+      "href": "/mental-health-consultation/mental-health-counselling-services/"
+    },
+    {
+      "title": "Family Therapist",
+      "description": "Therapists who treat the family as a partner in recovery. They help households support a loved one's treatment together.",
+      "href": "/mental-health-consultation/mental-health-counselling-services/"
+    }
+  ],
+  "knowledge": {
+    "title": "Knowledge Moves Us Forward",
+    "description": "The conversations we wish everyone had about mental health. Hear our mental health experts explain common conditions, treatments and recovery with clarity and compassion."
+  },
+  "faqs": [
+    {
+      "id": 1,
+      "attributes": {
+        "title": "What is an MDT at Sukoon Health?",
+        "answer": "A multidisciplinary team (MDT) brings several specialists together around one care plan. At Sukoon, a consultant psychiatrist leads the team. Psychologists, social workers, mental health nurses, occupational, art and yoga therapists and a nutritionist contribute to care. The team reviews progress together and keeps families informed."
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "title": "Should I see a psychiatrist or a psychologist first?",
+        "answer": "Psychiatrists are medical doctors who diagnose conditions and can prescribe medication. Psychologists assess thoughts, emotions and behaviour and provide therapy. During your first assessment, the team helps you decide which specialist should lead your care."
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "title": "What qualifications do Sukoon Health's psychiatrists hold?",
+        "answer": "Sukoon psychiatrists are licensed medical doctors with postgraduate training in psychiatry. Several have trained or worked in the UK, including in the NHS. Their areas of experience include addiction, sleep medicine and recovery-focused care."
+      }
+    },
+    {
+      "id": 4,
+      "attributes": {
+        "title": "Will I see the same doctor throughout treatment?",
+        "answer": "One consultant psychiatrist leads your care from the initial assessment through discharge and follow-up. Other specialists join the team as your needs change."
+      }
+    },
+    {
+      "id": 5,
+      "attributes": {
+        "title": "What is the difference between a psychologist and a therapist at Sukoon Health?",
+        "answer": "A clinical psychologist assesses what may be driving a pattern of thoughts or behaviour and develops a treatment plan. Therapists work with you on that plan through approaches such as cognitive behavioural therapy, dialectical behaviour therapy and art therapy. Your progress helps the team refine the plan."
+      }
+    },
+    {
+      "id": 6,
+      "attributes": {
+        "title": "Which specialists deliver DBT for borderline personality disorder?",
+        "answer": "Clinical psychologists at Sukoon deliver dialectical behaviour therapy (DBT) for borderline personality disorder. They coordinate with the specialists responsible for medication and family sessions."
+      }
+    },
+    {
+      "id": 7,
+      "attributes": {
+        "title": "Which specialists treat alcohol and drug dependence at Sukoon Health?",
+        "answer": "Addiction psychiatrists oversee medical assessment, withdrawal management and relapse prevention. Clinical psychologists provide therapy and psychiatric social workers connect families with the care team. These specialists work together in the D2R+ programme at the Sukoon Recovery Centre in Chattarpur."
+      }
+    },
+    {
+      "id": 8,
+      "attributes": {
+        "title": "When should a child see a child psychiatrist rather than a child psychologist?",
+        "answer": "A child psychiatrist can assess medical concerns and manage medication. A child psychologist focuses on emotional and behavioural concerns. Both work with children and families in age-appropriate sessions and can involve the other specialist when needed."
+      }
+    },
+    {
+      "id": 9,
+      "attributes": {
+        "title": "When should a couple or family see a therapist together rather than separately?",
+        "answer": "Joint sessions can help when a difficulty involves communication, conflict, trust or shared decisions. Family therapy can also help a household support someone in treatment. Individual and joint sessions can run alongside each other."
+      }
+    },
+    {
+      "id": 10,
+      "attributes": {
+        "title": "Does Sukoon Health treat drug addiction?",
+        "answer": "Yes. Sukoon’s D2R+ (Detox to Relapse-Free) programme tailors care to the substance used, the severity of dependence and each person’s clinical needs. Care includes monitoring, therapy and relapse prevention, with medically assisted detox when appropriate."
+      }
+    },
+    {
+      "id": 11,
+      "attributes": {
+        "title": "Does Sukoon Health treat alcohol dependence?",
+        "answer": "Yes. The D2R+ programme for alcohol dependence includes an individual assessment, medically assisted detox where appropriate, therapy and ongoing support to prevent relapse."
+      }
+    }
+  ]
+}

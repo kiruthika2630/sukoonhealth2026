@@ -1,0 +1,160 @@
+{
+  "title": "Alcohol De-Addiction & Rehabilitation Services In India",
+  "description": "Get evidence-based treatments and emotional support for alcohol de-addiction in India with Sukoon’s rehabilitation services. Take the first step today.",
+  "hero": "Take The First Step Towards Alcohol De-Addiction",
+  "intro": "Sukoon Health’s alcohol de-addiction programme helps individuals manage withdrawal, rebuild life and sustain long-term recovery.",
+  "benefitsTitle": "How Does Alcohol Rehabilitation Help?",
+  "benefitsIntro": "Alcohol dependence affects the body, mind, and life with those who care the most. Alcohol de-addiction treatment helps rebuild all three, one step at a time.",
+  "benefits": [
+    {
+      "title": "Safe Withdrawal Care",
+      "description": "Alcohol withdrawal treatment manages the neurological reasons for withdrawal. Our trained multidisciplinary team monitors every stage."
+    },
+    {
+      "title": "Restored Physical Health",
+      "description": "Alcohol use disrupts sleep, appetite, nutrient absorption and mood. Structured care helps individuals restore healthy routines."
+    },
+    {
+      "title": "Relapse Prevention",
+      "description": "Recovery is more than abstaining. Individuals learn to recognise triggers, manage cravings and build healthier coping strategies."
+    },
+    {
+      "title": "Rebuild Family Trust",
+      "description": "Alcohol dependence can strain relationships at home. Family sessions help rebuild trust and communication."
+    },
+    {
+      "title": "Aftercare Support",
+      "description": "Recovery doesn't end with discharge. The Aftercare Program helps individuals and families stay connected to support."
+    }
+  ],
+  "approach": "How Is Alcohol De-Addiction Treatment Approached?",
+  "model": "Alcohol dependence recovery rebuilds health, routines, and daily life. At Sukoon Health, our treatment follows D2R+ (Detox to Relapse-Free), a structured four-stage model.",
+  "stages": [
+    {
+      "name": "Detox",
+      "short": "Medical supervision",
+      "headingSuffix": " – Managing Severe Withdrawal",
+      "description": "Alcohol withdrawal treatment begins under close medical supervision. The team manages severe withdrawal safely from day one. This includes:",
+      "items": [
+        "Providing 24/7 monitoring and supervision during withdrawal.",
+        "Delivering evidence-based treatment and psychiatric support.",
+        "Monitoring sleep, nutrition, hydration, and vital signs.",
+        "Conducting regular clinical reviews to track early progress."
+      ]
+    },
+    {
+      "name": "Stabilisation",
+      "short": "Building a foundation",
+      "headingSuffix": " – Building a Foundation",
+      "description": "Once withdrawal passes, physical recovery becomes the focus. Individuals rebuild routines with clinical support. This includes:",
+      "items": [
+        "Restoring sleep, appetite, and daily structure.",
+        "Starting psychoeducation about personal triggers and cravings.",
+        "Tracking physical and mental health through regular reviews.",
+        "Preparing individuals for the next phase of care."
+      ]
+    },
+    {
+      "name": "Embedding",
+      "short": "Recovery skills",
+      "headingSuffix": " – Structured Rehabilitation",
+      "description": "Individuals choose Sukoon's rehabilitation services for more in-depth therapeutic work. Group sessions led by addiction specialists build peer support. This includes:",
+      "items": [
+        "Identifying personal triggers and behavioural patterns.",
+        "Building coping skills through CBT, MET, and family counselling.",
+        "Practising healthier routines and daily life skills.",
+        "Working with psychiatrists, psychologists, and occupational therapists as one team."
+      ]
+    },
+    {
+      "name": "Relapse-Free",
+      "short": "Continuing recovery",
+      "headingSuffix": " – Long-Term Recovery",
+      "description": "Discharge planning starts well before departure. Individuals leave with a clear relapse prevention plan. This includes:",
+      "items": [
+        "Learning to recognise early warning signs.",
+        "Building a personal relapse prevention plan.",
+        "Accessing aftercare and follow-up support, open to everyone.",
+        "Strengthening recovery through ongoing check-ins."
+      ]
+    }
+  ],
+  "team": "Meet Our Experts",
+  "teamIntro": "Grounded in Compassion, Focused on Recovery",
+  "teamBody": "Our team of psychiatrists, psychologists, therapists, nurses, and allied health professionals collaborates to deliver holistic, evidence-based care tailored to each individual's needs.",
+  "centres": "Find an Alcohol De-Addiction Centre Near You",
+  "centreIntro": "Each of our rehabilitation service centres provides recovery-focused environments designed to support safety, dignity, and long-term wellbeing throughout the recovery journey.",
+  "stories": [
+    [
+      "When I first came to Sukoon, my withdrawal symptoms were frightening. The alcohol de-addiction team monitored me through every difficult hour and made sure I was never left to manage it alone. Knowing someone was always there made those first few days feel far less overwhelming.",
+      "Business Owner, 42"
+    ],
+    [
+      "I had been trying to quit smoking and drinking for a long time, but failed. But at Sukoon, what stood out was how the programme was built around my specific situation. The daily schedule and family therapy sessions changed things at home.\n\nMy family finally understood what I had been going through, and I understood how much it had affected them. It brought us closer at a time when things had felt very distant.",
+      "Teacher, 26"
+    ],
+    [
+      "I was worried about what would happen after I left Sukoon. The aftercare programme meant I did not have to figure that out alone. Regular check-ins and continued support made the transition back to daily life feel manageable rather than frightening.",
+      "IT Professional, 31"
+    ]
+  ],
+  "faqs": [
+    {
+      "id": "alcohol-0",
+      "attributes": {
+        "title": "What is alcohol addiction?",
+        "answer": "Alcohol addiction, also known as alcohol dependence syndrome or alcohol use disorder, is a condition in which an individual develops a compulsive need to consume alcohol despite its impact on health, relationships, and daily functioning. It is a recognised medical condition that affects brain chemistry and behaviour over time. With structured alcohol de-addiction treatment, individuals can work towards regaining control and stability."
+      }
+    },
+    {
+      "id": "alcohol-1",
+      "attributes": {
+        "title": "What is alcohol rehabilitation, and how does it work?",
+        "answer": "Alcohol rehabilitation is a structured treatment process that helps individuals reduce or stop alcohol use while developing healthier coping strategies. It typically includes assessment, withdrawal management, therapy, rehabilitation activities, group support, relapse prevention planning, and ongoing aftercare. The goal is to support sustainable recovery and improved quality of life."
+      }
+    },
+    {
+      "id": "alcohol-2",
+      "attributes": {
+        "title": "How long does alcohol rehabilitation take?",
+        "answer": "The duration varies depending on individual needs, severity of alcohol dependence, physical health, mental health conditions, and recovery goals. Some people may require a few weeks of structured rehabilitation, while others benefit from longer-term programmes and ongoing aftercare support."
+      }
+    },
+    {
+      "id": "alcohol-3",
+      "attributes": {
+        "title": "What are some good alcohol de-addiction rehabilitation centres in India?",
+        "answer": "Good rehabilitation centres provide evidence-based care, multidisciplinary support, medical supervision, personalised treatment planning, and long-term recovery services. When choosing an alcohol rehabilitation centre, it is important to evaluate clinical expertise, rehabilitation programmes, and aftercare support."
+      }
+    },
+    {
+      "id": "alcohol-4",
+      "attributes": {
+        "title": "How to quit alcohol addiction?",
+        "answer": "Quitting alcohol addiction can be challenging without structured support from a medical and mental health expert. The most effective way is to seek professional help at our alcohol de-addiction centre, where alcohol dependence treatment is tailored to your needs. Along with medical stabilisation, counselling and family support play a vital role in sustaining recovery. Remember, it’s about learning how to rebuild balance and resilience."
+      }
+    },
+    {
+      "id": "alcohol-5",
+      "attributes": {
+        "title": "How can I help a family member get into alcohol rehab?",
+        "answer": "Start with a supportive and non-judgmental conversation. Encourage them to seek professional help and offer assistance with appointments or assessments. Family involvement can play an important role throughout the recovery process while respecting the individual's autonomy and readiness for treatment."
+      }
+    },
+    {
+      "id": "alcohol-6",
+      "attributes": {
+        "title": "What happens after alcohol rehabilitation is complete?",
+        "answer": "Recovery continues after formal treatment ends. Individuals may participate in aftercare programmes, follow-up appointments, support groups, and relapse prevention planning. Ongoing support helps maintain recovery and address challenges as they arise."
+      }
+    },
+    {
+      "id": "alcohol-7",
+      "attributes": {
+        "title": "What are the signs that someone may need alcohol de-addiction treatment?",
+        "answer": "Common signs include difficulty controlling alcohol consumption, frequent binge drinking, withdrawal symptoms when not drinking, increased tolerance, neglecting responsibilities, relationship difficulties, and repeated unsuccessful attempts to stop drinking. A professional assessment can help determine appropriate treatment needs."
+      }
+    }
+  ],
+  "contact": "Take the first step towards recovery today."
+}

@@ -1,0 +1,16 @@
+:root {
+  --font-sans: Figtree, sans-serif;
+}
+
+/* Layered important declarations take priority over legacy styled-components
+   font overrides. Leave icon glyphs on pseudo-elements alone. */
+@layer siteTypography {
+  html,
+  body,
+  body *,
+  input::placeholder,
+  textarea::placeholder,
+  input::file-selector-button {
+    font-family: var(--font-sans) !important;
+  }
+}

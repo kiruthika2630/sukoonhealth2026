@@ -1,0 +1,55 @@
+.sk-home.alcohol-recovery {
+  .therapists-badge {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+    span::before {
+      content: "›";
+      margin-right: 10px;
+    }
+    > a {
+      min-height: 0;
+    }
+    a:hover {
+      color: inherit;
+      text-decoration: underline;
+    }
+  }
+  @media (max-width: 540px) {
+    .therapists-badge span:not([aria-current]),
+    .therapy-stages .stage-step b {
+      display: none;
+    }
+  }
+  .therapists-review-inner img {
+    flex-shrink: 0;
+  }
+  .heading .subtitle,
+  .therapy-stages > .subtitle {
+    max-width: 760px;
+    margin: 12px auto 0;
+    color: var(--color-text-muted);
+  }
+  .therapy-stages > .subtitle {
+    margin-bottom: 36px;
+  }
+  .benefit {
+    img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+    > div {
+      padding: 24px;
+    }
+    p {
+      color: var(--color-text-muted);
+      margin-top: 12px;
+    }
+  }
+  .quotes blockquote {
+    white-space: pre-line;
+  }
+  #contact {
+    scroll-margin-top: 136px;
+  }
+}

@@ -1,0 +1,151 @@
+.sk-home:is(.disorder-landing, .about-landing, .media-landing, .contact-landing, .faq-landing, .blog-landing, .whitepapers-landing, .international-page, .doctors-landing) {
+  .expert-banner {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: center;
+    min-height: 480px;
+    picture, img, &::before {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 65% center;
+      z-index: -2;
+    }
+    &::before {
+      content: "";
+      background: linear-gradient(90deg, rgba(28,43,40,.94), rgba(28,43,40,.74) 40%, transparent 74%);
+      z-index: -1;
+    }
+    h1 {
+      max-width: 560px;
+    }
+    .subtitle {
+      max-width: 510px;
+      margin-top: 20px;
+    }
+  }
+  .expert-intro {
+    max-width: 840px;
+    margin: 0 auto 36px;
+    text-align: center;
+    p {
+      color: var(--color-text-muted);
+      margin-top: 12px;
+    }
+  }
+  .specialty {
+    padding: 28px;
+    gap: 12px;
+    color: var(--color-primary);
+    p {
+      color: var(--color-text-muted);
+      margin-bottom: 12px;
+    }
+    .sk-btn {
+      align-self: flex-start;
+      margin-top: auto;
+    }
+    &:hover, &:focus-within {
+      transform: translateY(-2px);
+      border-color: var(--teal-200);
+      box-shadow: var(--shadow-md);
+    }
+  }
+  .talk-cover {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16/9;
+    background: var(--color-primary);
+    img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .disk {
+      position: relative;
+      box-shadow: var(--shadow-md);
+    }
+  }
+  .talk h3 {
+    padding: 20px 24px;
+    font: 600 var(--fs-h4)/var(--lh-h4) var(--font-sans);
+  }
+  @media (max-width: 1023px) {
+    .expert-banner {
+      h1, .subtitle {
+        max-width: 55%;
+      }
+    }
+  }
+  @media (max-width: 767px) {
+    .expert-banner {
+      min-height: 0;
+      background: var(--teal-900);
+      picture {
+        height: 320px;
+      }
+      img {
+        object-position: center 20%;
+      }
+      &::before {
+        height: 320px;
+        background: linear-gradient(0deg, var(--teal-900), transparent 55%);
+      }
+      .wrap {
+        margin-top: 200px;
+      }
+      .actions {
+        margin-top: 24px;
+      }
+      h1, .subtitle {
+        max-width: 100%;
+      }
+    }
+    .specialty {
+      padding: 24px;
+    }
+  }
+}
+
+@keyframes sk-banner-pulse {
+  50% {
+    transform: scale(1.09);
+    opacity: 0.65;
+  }
+}
+
+.sk-home:is(.about-landing, .media-landing, .contact-landing, .faq-landing, .blog-landing, .whitepapers-landing, .legal-page, .international-page, .doctors-landing) {
+  .expert-banner {
+    overflow: hidden;
+
+    &::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      width: min(68vw, 512px);
+      aspect-ratio: 1;
+      top: max(-17.5vw, -132px);
+      right: max(-18vw, -136px);
+      --ring: rgba(40, 75, 68, 0.22);
+      background: radial-gradient(
+        closest-side,
+        rgba(115, 177, 157, 0.2) 33%, transparent 33.5%,
+        transparent calc(49% - 1px), var(--ring) 49%, transparent calc(49% + 1px),
+        transparent calc(66% - 1px), var(--ring) 66%, transparent calc(66% + 1px),
+        transparent calc(83% - 1px), var(--ring) 83%, transparent calc(83% + 1px),
+        transparent calc(100% - 1px), var(--ring) 100%
+      );
+      border-radius: 50%;
+
+      @media (prefers-reduced-motion: no-preference) {
+        animation: sk-banner-pulse 7s ease-in-out infinite;
+      }
+    }
+  }
+}

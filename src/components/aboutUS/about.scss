@@ -1,0 +1,152 @@
+.sk-home.about-landing {
+  @media (min-width: 768px) {
+    .expert-banner img {
+      object-position: center 74%;
+    }
+  }
+  .about-pair,
+  .about-resources {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .about-copy,
+  #inside-sukoon .wrap {
+    align-items: center;
+    gap: 56px;
+    p {
+      margin-top: 16px;
+    }
+  }
+  .about-copy {
+    color: var(--color-text-muted);
+    h2 {
+      color: var(--color-text);
+    }
+    a {
+      color: var(--color-brand);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  }
+  .about-purpose {
+    border-radius: var(--r-lg);
+    padding: 40px;
+  }
+  .about-icon {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+  }
+  iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+    aspect-ratio: 16/9;
+    border-radius: var(--r-lg);
+  }
+  .about-member {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+    padding: 16px;
+    img {
+      width: 39%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: var(--r-md);
+    }
+    p {
+      margin: 8px 0 20px;
+      color: var(--color-text-muted);
+    }
+  }
+  .tabs button {
+    flex: 1;
+    min-width: max-content;
+    color: var(--color-primary);
+    &[aria-pressed="true"] {
+      background: var(--color-primary);
+      color: white;
+    }
+  }
+  .about-map {
+    display: grid;
+    grid-template-columns: 55% 1fr;
+    align-items: center;
+    padding: 12px;
+    iframe {
+      background: var(--teal-50);
+    }
+    > div {
+      padding: 32px;
+    }
+  }
+  .actions {
+    flex-wrap: wrap;
+    margin-top: 24px;
+  }
+  .about-resources {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-bottom: 32px;
+    h3 {
+      font-size: var(--fs-h4);
+      line-height: var(--lh-h4);
+    }
+    .talk-cover img {
+      height: 100%;
+      margin: 0;
+    }
+    strong {
+      margin-top: auto;
+    }
+  }
+  @media (max-width: 1023px) {
+    .about-copy,
+    #inside-sukoon .wrap {
+      gap: 24px;
+    }
+    .about-member {
+      flex-direction: column;
+      text-align: center;
+      img {
+        width: 100%;
+      }
+    }
+    .about-map {
+      grid-template-columns: 1fr 1fr;
+      iframe {
+        height: 100%;
+      }
+    }
+    .about-purpose {
+      padding: 24px;
+    }
+  }
+  @media (max-width: 767px) {
+    .about-pair,
+    .about-resources,
+    .about-map {
+      grid-template-columns: 1fr;
+    }
+    .about-map > div {
+      padding: 20px 8px;
+    }
+    .about-map iframe {
+      height: 260px;
+    }
+    .tabs {
+      flex-wrap: wrap;
+    }
+    .tabs button {
+      padding-inline: 12px;
+    }
+    .about-member img {
+      max-width: 300px;
+    }
+    .expert-banner .actions {
+      gap: 12px;
+    }
+  }
+}

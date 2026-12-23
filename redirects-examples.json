@@ -1,0 +1,66 @@
+[
+  {
+    "from": "/about",
+    "to": "/about-us",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect about page to about-us"
+  },
+  {
+    "from": "/contact",
+    "to": "/get-in-touch",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect contact to get-in-touch"
+  },
+  {
+    "from": "/services",
+    "to": "/psychiatric-services",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect services to psychiatric-services"
+  },
+  {
+    "from": "/old-blog/:slug",
+    "to": "/blog/:slug",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect old blog posts to new blog structure"
+  },
+  {
+    "from": "/old-blog/*",
+    "to": "/blog/:splat",
+    "status": 301,
+    "force": true,
+    "comment": "Wildcard redirect for old blog paths"
+  },
+  {
+    "from": "/locations/delhi",
+    "to": "/psychiatric-hospital-in-delhi",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect location page"
+  },
+  {
+    "from": "/locations/gurgaon",
+    "to": "/psychiatric-hospital-in-Gurgaon",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect location page"
+  },
+  {
+    "from": "/treatment/:treatment",
+    "to": "/mental-health-consultation/:treatment",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect treatment pages to mental-health-consultation"
+  },
+  {
+    "from": "/old-article",
+    "to": "https://external-site.com/article",
+    "status": 301,
+    "force": true,
+    "comment": "Redirect to external URL"
+  }
+]
+

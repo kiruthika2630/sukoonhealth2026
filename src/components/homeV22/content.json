@@ -1,0 +1,232 @@
+{
+  "hospitals": [
+    ["Sukoon Psychiatry Centre - Gurgaon", "/psychiatric-hospital-in-gurgaon/"],
+    ["Sukoon Recovery Centre - Chhatarpur", "/rehabilitation-centre-in-delhi/"],
+    [
+      "Sukoon Psychiatry Centre - Bengaluru",
+      "/psychiatric-hospital-in-bengaluru/"
+    ],
+    [
+      "Sukoon Psychiatry Centre - Hyderabad",
+      "/psychiatric-hospital-in-hyderabad/"
+    ]
+  ],
+  "services": [
+    ["Acute Psychiatric Care", "/psychiatric-services/acute-psychiatry-care/"],
+    [
+      "Psychiatric ICU",
+      "/psychiatric-services/psychiatric-intensive-care-unit/"
+    ],
+    [
+      "Sukoon at Home Care",
+      "/psychiatric-services/sukoon-at-home-care-clients/"
+    ],
+    ["Geriatric Care", "/psychiatric-services/geriatric-psychiatry/"],
+    ["Women's Mental Health", "/psychiatric-services/women-focused-care/"],
+    [
+      "Children's Mental Health",
+      "/psychiatric-services/children-teens-mental-health-services/"
+    ],
+    ["Alcohol Rehab", "/rehabilitation-services/alcohol-deaddiction-in-india/"],
+    ["Drug Rehab", "/rehabilitation-services/drug-deaddiction/"],
+    ["Habit Rehab", "/rehabilitation-services/habit-deaddiction/"],
+    ["Gambling Deaddiction", "/disorders/gambling-addiction/"],
+    ["Nicotine Deaddiction", "/disorders/nicotine-addiction/"],
+    ["Porn Deaddiction", "/blog/porn-addiction-treatment-india/"],
+    [
+      "Clinical Psychologist",
+      "/mental-health-consultation/clinical-psychologists-in-india/"
+    ],
+    [
+      "Mental Health Counselling",
+      "/mental-health-consultation/mental-health-counselling-services/"
+    ],
+    [
+      "Art Therapy",
+      "/mental-health-consultation/art-therapy-for-mental-health/"
+    ],
+    [
+      "RTMS Treatment",
+      "/mental-health-consultation/rtms-treatment-for-mental-health/"
+    ],
+    [
+      "Cognitive Remediation",
+      "/mental-health-consultation/cognitive-remediation-therapy/"
+    ],
+    [
+      "Psychoanalytic Therapy",
+      "/mental-health-consultation/psychoanalytic-therapist-for-mental-health/"
+    ],
+    [
+      "Occupational Therapy",
+      "/mental-health-consultation/occupational-therapy-treatment/"
+    ],
+    [
+      "Psychiatric Treatment",
+      "/mental-health-consultation/psychiatric-treatment-in-India/"
+    ],
+    [
+      "Psycho Oncology",
+      "/mental-health-consultation/psycho-onocology-for-cancer/"
+    ],
+    [
+      "Psychometric Testing",
+      "/mental-health-consultation/psychometric-testing-for-mental-health/"
+    ],
+    [
+      "Ketamine Infusion Therapy",
+      "/mental-health-consultation/ketamine-infusion-therapy/"
+    ],
+    [
+      "Electroconvulsive Therapy",
+      "/mental-health-consultation/electro-convulsive-therapy/"
+    ]
+  ],
+  "more": [
+    ["About Us", "/about-us/"],
+    ["Media", "/media/"],
+    ["Contact Us", "/get-in-touch/"],
+    ["FAQs", "/faqs/"],
+    ["International Patients", "/international-patient-services/"],
+    ["Whitepapers", "/whitepapers/"],
+    ["Careers", "/careers/"]
+  ],
+  "expertise": [
+    ["Drug Addiction", "/disorders/drug-deaddiction-treatment-in-india/"],
+    ["Alcohol Addiction", "/disorders/alcohol-deaddiction-centre-in-india/"],
+    ["Schizophrenia", "/disorders/schizophrenia-treatment-in-india/"],
+    ["Bipolar Disorder", "/disorders/bipolar-disorder-treatment-in-india/"],
+    [
+      "Borderline Personality Disorder",
+      "/disorders/borderline-personality-disorder-treatment-in-india/"
+    ],
+    [
+      "Social Anxiety Disorder",
+      "/disorders/social-anxiety-disorder-treatment-in-india/"
+    ],
+    [
+      "Persistent Depressive Disorder",
+      "/disorders/persistent-depressive-disorder-treatment-in-india/"
+    ],
+    [
+      "Narcissistic Personality Disorder",
+      "/disorders/narcissistic-personality-disorder-in-india/"
+    ],
+    ["Claustrophobia", "/disorders/claustrophobia-treatment-in-india/"]
+  ],
+  "footer": [
+    [
+      ["Our Locations", ""],
+      [
+        "Sukoon Recovery Centre, Chattarpur (Rehab)",
+        "/rehabilitation-centre-in-delhi/"
+      ],
+      [
+        "Sukoon Psychiatry Centre, Gurgaon (Hospital)",
+        "/psychiatric-hospital-in-gurgaon/"
+      ],
+      [
+        "Sukoon Psychiatry Centre, Bangalore (Hospital)",
+        "/psychiatrist-bengaluru/"
+      ],
+      [
+        "Sukoon Psychiatry Centre, Hyderabad (Hospital)",
+        "/psychiatrist-hyderabad/"
+      ],
+      [
+        "Sukoon On Campus, JGU Sonipat",
+        "https://jgu.edu.in/proactive-mental-health-support/"
+      ]
+    ],
+    [
+      ["Our Services", ""],
+      [
+        "Inpatient Psychiatric Care",
+        "/psychiatric-services/acute-psychiatry-care"
+      ],
+      [
+        "Psychology & Therapy",
+        "/mental-health-consultation/clinical-psychologists-in-india"
+      ],
+      [
+        "Rehab & De-Addiction Programs",
+        "/rehabilitation-services/alcohol-deaddiction"
+      ],
+      [
+        "Family Counselling",
+        "/mental-health-consultation/mental-health-counselling-services"
+      ],
+      [
+        "Outpatient Services",
+        "/mental-health-consultation/psychiatric-treatment-in-India"
+      ]
+    ],
+    [
+      ["Resources & Information", ""],
+      ["Our Experts", "/our-doctors"],
+      ["FAQs", "/faqs"],
+      ["About Us", "/about-us"],
+      ["Contact Us", "/get-in-touch/"],
+      ["Media", "/media"],
+      ["Privacy Policy", "/privacy-policy"],
+      ["Blog", "/blog"],
+      ["Terms & Conditions", "/terms-and-condition"],
+      ["Bio Medical Waste Report", "/bio-medical-waste"]
+    ]
+  ],
+  "insurers": [
+    [
+      "HDFC ERGO",
+      "https://res.cloudinary.com/dzywgesd7/image/upload/v1791912436/HDFC_ERGO_logo_ymtf9f.webp"
+    ],
+    [
+      "ICICI Lombard",
+      "https://res.cloudinary.com/dzywgesd7/image/upload/v1791912436/ICICI_Lombard_Nibhaye_Vaade_Logo_rzw23m.webp"
+    ],
+    [
+      "Star Health",
+      "https://res.cloudinary.com/dzywgesd7/image/upload/v1791912436/Star_Health_Insurance_h4bjgl.webp"
+    ],
+    [
+      "Bajaj Allianz",
+      "https://res.cloudinary.com/dzywgesd7/image/upload/v1791912436/Bajaj_Allianz_Logo_nvtajm.webp"
+    ],
+    [
+      "Niva Bupa",
+      "https://res.cloudinary.com/dzywgesd7/image/upload/v1791912436/Niva_Bupa_Health_Insurance_Logo_hdqyzc.webp"
+    ]
+  ],
+  "quotes": [
+    [
+      "Sukoon has almost a 1:1 ratio with the infrastructure and the patient at almost every level. They always take their clinical decision by discussing amongst a multidisciplinary team of doctors, which is something unique.",
+      "Dr. Sachin Mangla",
+      "Neuropsychiatrist",
+      "Consultant Psychiatrist"
+    ],
+    [
+      "Inpatient Psychiatry in India is always equated to an asylum kind of care but I have seen Sukoon and met with the founders, and their vision seems to be very aligned to what a lot of our patients want and what our families want.",
+      "Dr. Sowmya Krishna",
+      "Green Oak Initiative",
+      "Consultant Psychiatrist"
+    ],
+    [
+      "Their centre in Bangalore is excellently located, it is quiet, very well planned, the furnishings are soft and gentle to the eyes - mental health needs places like these to provide the kind of environment that is conducive for recovery.",
+      "Dr. Kalyan Sundaram",
+      "Richmond Fellowship Society",
+      "Psychiatrist"
+    ],
+    [
+      "We have been looking forward to a really nice facility for our patients to come to, get admitted, get better and go home. Sukoon seems awesome.",
+      "Dr. Meena Gnanasekharan",
+      "Reach Psychiatry",
+      "Adolescent and Child Psychiatrist"
+    ]
+  ],
+  "social": [
+    "https://www.facebook.com/sukoonhealth/",
+    "https://twitter.com/sukoonhealth",
+    "https://in.linkedin.com/company/sukoon-health",
+    "https://www.instagram.com/sukoonhealth",
+    "https://www.youtube.com/channel/UCbKHCmODxXKUVicMmfouNcg"
+  ]
+}

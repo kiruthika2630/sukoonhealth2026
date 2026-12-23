@@ -1,0 +1,45 @@
+.careers-slider { min-width: 0; max-width: 100%; }
+.careers-slider-track { display: grid; min-width: 0; gap: 24px; }
+.careers-slider-thrives { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.careers-slider-learning { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.careers-slider-why { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.careers-slider-slide { display: flex; min-width: 0; }
+.careers-slider-slide > article { width: 100%; }
+.careers-slider-controls { display: none; }
+
+@media (min-width: 769px) and (max-width: 1100px) {
+  .careers-slider-learning { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 769px) and (max-width: 991px) {
+  .careers-slider-why { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .careers-slider-track {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    padding: 4px 0 16px;
+  }
+  .careers-slider-track::-webkit-scrollbar { display: none; }
+  .careers-slider-slide {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+  .careers-slider-controls { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 8px; }
+  .careers-slider-arrow {
+    display: grid; place-items: center; width: 44px; height: 44px; padding: 0;
+    border: 1px solid #c9d9d3; border-radius: 50%; background: white; color: #3f7268; cursor: pointer;
+  }
+  .careers-slider-arrow:disabled { opacity: .35; cursor: default; }
+  .careers-slider-arrow svg { width: 20px; height: 20px; }
+  .careers-slider-dots { display: flex; align-items: center; }
+  .careers-slider-dot { display: grid; place-items: center; width: 28px; height: 44px; border: 0; padding: 0; background: transparent; cursor: pointer; }
+  .careers-slider-dot::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #c5d6cf; }
+  .careers-slider-dot[aria-pressed="true"]::before { background: #3f7268; }
+}

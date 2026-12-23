@@ -1,0 +1,44 @@
+[build]
+  command = "npm install --legacy-peer-deps && npm run build"
+  publish = "public"
+
+[[plugins]]
+  package = "@netlify/plugin-gatsby"
+
+[build.environment]
+  NODE_VERSION = "18"
+  NPM_FLAGS = "--legacy-peer-deps"
+
+# --- 2. YOUTUBE ERROR FIX (Critical) ---
+[[headers]]
+  for = "/*"
+  [headers.values]
+    referrer-policy = "strict-origin-when-cross-origin"
+    x-frame-options = "DENY"
+    x-xss-protection = "1; mode=block"
+    x-content-type-options = "nosniff"
+
+# 301 Redirects: prefer gatsby-node + public/_redirects (built in onPostBuild).
+# Netlify processes _redirects BEFORE netlify.toml; a /* here would run after
+# _redirects and could not fix Strapi rules. Legacy asperger rules live in gatsby-node.
+
+# Apex (non-www) → www — must use full URLs for domain-level redirects
+[[redirects]]
+  from = "https://sukoonhealth.com/*"
+  to = "https://www.sukoonhealth.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://sukoonhealth.com/*"
+  to = "https://www.sukoonhealth.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.sukoonhealth.com/*"
+  to = "https://www.sukoonhealth.com/:splat"
+  status = 301
+  force = true
+
+
