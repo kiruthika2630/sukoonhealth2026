@@ -185,11 +185,16 @@ Copy `.env.example` to `.env` and configure:
 | `STRAPI_API_URL` | Strapi backend URL |
 | `STRAPI_ACCESS_TOKEN` / `STRAPI_TOKEN` | Strapi API token |
 | `GATSBY_STRAPI_API_URL` | Strapi URL exposed to browser |
-| `GATSBY_STRAPI_ACCESS_TOKEN` | Strapi token for client-side requests |
 | `STRAPI_DISABLE` | Set to `true` to skip Strapi during build |
 | `GATSBY_CLOUDINARY_CLOUD_NAME` | Cloudinary cloud name |
 | `CLOUDINARY_*` | Cloudinary credentials (upload script only) |
-| `GATSBY_LSQ_*` | LeadSquared CRM credentials |
+| `GATSBY_LSQ_HOST` / `GATSBY_LSQ_LEAD_UPDATE_BEHAVIOR` | Public LeadSquared settings only |
+
+Keep credentials in ignored local environment files or the hosting provider's
+private environment settings. Gatsby exposes `GATSBY_` variables to visitors.
+Use `STRAPI_ACCESS_TOKEN` for builds and Gatsby Functions. Deploy the
+`/api/disorder-content` function alongside the static site for menu and page
+refreshes. Never configure browser-prefixed Strapi or LeadSquared credentials.
 
 ---
 

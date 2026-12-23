@@ -2,8 +2,6 @@
 // These are embedded at build time
 const baseUrl = (process.env.GATSBY_STRAPI_API_URL || process.env.STRAPI_API_URL || "https://sukoon-backend-tr0r.onrender.com") + "/api/";
 const headerConfig = {
-  Authorization:
-    "Bearer " + (process.env.GATSBY_STRAPI_ACCESS_TOKEN || process.env.STRAPI_TOKEN || ""),
   "Content-Type": "application/json",
 };
 

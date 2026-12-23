@@ -10,41 +10,6 @@ import { normalizeKnowledgeHubBlogs } from "../../utils/strapiDisorderZones";
 // API configuration — production Strapi (Render fallback is suspended)
 const STRAPI_API_URL =
   process.env.GATSBY_STRAPI_API_URL || "https://api.sukoonhealth.com";
-const STRAPI_TOKEN =
-  process.env.GATSBY_STRAPI_ACCESS_TOKEN ||
-  "8eef56e86a4d863a33d547da01f057e63aefc8853419a80e50412b127dc7ff2855ab2ad757ecc60952760f2c227609694c7fbf8d97a7ea81f48d0201d63ba39a3ee7e9f52683807d9e49488e9a0051f9127ece4555e14dc46b178a195a3e59c32658546e3955df82bc1188e3769d12879e5ecdd732fa03a2ef954b2f05b94a88";
-
-/** Strapi v5 rejects populate=deep — keep in sync with scripts/fetch-disorder-ssg-data.js */
-function buildDisorderLocationClientQuery(locationSlug, parentDisorderSlug) {
-  const params = new URLSearchParams();
-  params.set("filters[slug][$eq]", locationSlug);
-  if (parentDisorderSlug) {
-    params.set("filters[disorder][slug][$eq]", parentDisorderSlug);
-  }
-  params.set("populate[disorder][populate]", "*");
-  params.set("populate[knowledge_hub_blogs][populate][blogs][populate]", "*");
-  [
-    "disorder.disorder-banner",
-    "disorder.symptoms",
-    "disorder.disorder-conditions",
-    "disorder.disorder-videos",
-    "disorder.disorder-static-content",
-    "disorder.disorder-steps",
-    "disorder.disorder-support",
-    "disorder.disorder-amenities",
-    "disorder.disorder-unique",
-    "disorder.disorder-contact",
-    "disorder.disorder-testimonial",
-    "disorder.disorder-faqs",
-    "disorder.disorder-experts",
-  ].forEach((component) => {
-    params.set(
-      `populate[DisorderDynamicZones][on][${component}][populate]`,
-      "*"
-    );
-  });
-  return params;
-}
 
 function buildDisorderRecordFromLocation(attrs) {
   const disorderRel = attrs?.disorder;
@@ -116,17 +81,9 @@ export default function DisorderLocationDetailComponent({ pageContext }) {
           return;
         }
 
-        const response = await fetch(
-          `${STRAPI_API_URL}/api/disorder-locations?${buildDisorderLocationClientQuery(
-            currentSlug,
-            parentDisorderSlug
-          )}`,
-          {
-            headers: {
-              Authorization: `Bearer ${STRAPI_TOKEN}`,
-            },
-          }
-        );
+        const query = new URLSearchParams({ view: "location", slug: currentSlug });
+        if (parentDisorderSlug) query.set("parent", parentDisorderSlug);
+        const response = await fetch(`/api/disorder-content?${query}`);
 
         if (response.ok) {
           const res = await response.json();

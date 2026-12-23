@@ -4,9 +4,6 @@ import {
   getStrapiMediaUrl,
 } from "./strapiDisorderZones";
 
-const DEFAULT_STRAPI_TOKEN =
-  "8eef56e86a4d863a33d547da01f057e63aefc8853419a80e50412b127dc7ff2855ab2ad757ecc60952760f2c227609694c7fbf8d97a7ea81f48d0201d63ba39a3ee7e9f52683807d9e49488e9a0051f9127ece4555e14dc46b178a195a3e59c32658546e3955df82bc1188e3769d12879e5ecdd732fa03a2ef954b2f05b94a88";
-
 const normalizeApiUrl = (url) => {
   let normalized = (url || "https://api.sukoonhealth.com").trim().replace(/\/$/, "");
   if (normalized.endsWith("/api")) {
@@ -22,17 +19,12 @@ const getStrapiServerConfig = () => {
       ? process.env.GATSBY_STRAPI_API_URL
       : process.env.STRAPI_API_URL || process.env.GATSBY_STRAPI_API_URL
   );
-  const token =
-    (isBrowser
-      ? process.env.GATSBY_STRAPI_ACCESS_TOKEN
-      : process.env.STRAPI_ACCESS_TOKEN ||
-        process.env.STRAPI_TOKEN ||
-        process.env.GATSBY_STRAPI_ACCESS_TOKEN) || DEFAULT_STRAPI_TOKEN;
+  const token = isBrowser ? undefined : process.env.STRAPI_ACCESS_TOKEN || process.env.STRAPI_TOKEN;
   return { apiURL, token };
 };
 
 const strapiHeaders = (token) => ({
-  Authorization: `Bearer ${token}`,
+  ...(token ? { Authorization: `Bearer ${token}` } : {}),
   "Content-Type": "application/json",
 });
 

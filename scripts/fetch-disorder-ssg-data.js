@@ -13,12 +13,7 @@ function getStrapiConfig() {
     "https://api.sukoonhealth.com"
   ).replace(/\/$/, "");
 
-  // Fall back matches gatsby-config.js so production builds without a local
-  // .env still embed SSG payloads (same token the site already ships with).
-  const accessToken =
-    process.env.STRAPI_ACCESS_TOKEN ||
-    process.env.GATSBY_STRAPI_ACCESS_TOKEN ||
-    "8eef56e86a4d863a33d547da01f057e63aefc8853419a80e50412b127dc7ff2855ab2ad757ecc60952760f2c227609694c7fbf8d97a7ea81f48d0201d63ba39a3ee7e9f52683807d9e49488e9a0051f9127ece4555e14dc46b178a195a3e59c32658546e3955df82bc1188e3769d12879e5ecdd732fa03a2ef954b2f05b94a88";
+  const accessToken = process.env.STRAPI_ACCESS_TOKEN || process.env.STRAPI_TOKEN;
 
   return { apiURL, accessToken };
 }

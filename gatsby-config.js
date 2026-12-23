@@ -5,12 +5,15 @@
 // Load environment variables from .env file
 require('dotenv').config();
 
+// Gatsby embeds GATSBY_ variables in client JavaScript.
+if (["GATSBY_STRAPI_ACCESS_TOKEN", "GATSBY_LSQ_ACCESS_KEY", "GATSBY_LSQ_SECRET_KEY"].some(key => process.env[key])) {
+  throw new Error("Remove browser-prefixed API credentials before building. Use server-only credentials.");
+}
+
 // Strapi API configuration - can be overridden with environment variables
 const strapiConfig = {
   apiURL: process.env.STRAPI_API_URL || "https://sukoon-backend-tr0r.onrender.com/",
-  accessToken:
-    process.env.STRAPI_ACCESS_TOKEN ||
-    "8eef56e86a4d863a33d547da01f057e63aefc8853419a80e50412b127dc7ff2855ab2ad757ecc60952760f2c227609694c7fbf8d97a7ea81f48d0201d63ba39a3ee7e9f52683807d9e49488e9a0051f9127ece4555e14dc46b178a195a3e59c32658546e3955df82bc1188e3769d12879e5ecdd732fa03a2ef954b2f05b94a88",
+  accessToken: process.env.STRAPI_ACCESS_TOKEN || process.env.STRAPI_TOKEN,
   collectionTypes: [
     {
       singularName: "blog",

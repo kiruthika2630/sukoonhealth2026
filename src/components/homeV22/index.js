@@ -4,13 +4,15 @@ import Centres from "./Centres";
 import { Experts, Perspectives, Blogs, Faq } from "./Collections";
 import { Consultation, Contact } from "./Contact";
 import { useReveals, Icon, Button, Counter, phone } from "./ui";
-import { expertise, insurers } from "./content.json";
+import content from "./content.json";
 import a2r from "../../newDesignImages/pdf/a2r.pdf";
 import d2r from "../../newDesignImages/pdf/d2r.pdf";
 import hero from "../../images/header/banner-bg.webp";
 import "./grid.css";
 import "./system.css";
 import "./home.scss";
+
+const { expertise, insurers } = content;
 
 const trust = [
   ["users", "40K+ People Treated"],

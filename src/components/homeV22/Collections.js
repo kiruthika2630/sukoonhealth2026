@@ -1,7 +1,10 @@
 import React, { useState, useRef } from "react";
 import { Icon, Button, Rail, Slider, booking } from "./ui";
-import { quotes } from "./content.json";
+import content from "./content.json";
 import { homeFaqArray } from "../../newDesignComponents/arrayNewData/faqArrayData";
+
+const { quotes } = content;
+
 export function DoctorResults({ doctors, consult, category, centres }) {
   const [detail, show] = useState(null);
   const dialog = useRef();

@@ -19,11 +19,6 @@ import {
 import { getUrlFromImportPath } from "../../utils/cloudinary";
 import { menuData } from "../arrayNewData/arrayNewData";
 
-const STRAPI_API_URL =
-  process.env.GATSBY_STRAPI_API_URL || "https://api.sukoonhealth.com";
-const STRAPI_TOKEN =
-  process.env.GATSBY_STRAPI_ACCESS_TOKEN ||
-  "8eef56e86a4d863a33d547da01f057e63aefc8853419a80e50412b127dc7ff2855ab2ad757ecc60952760f2c227609694c7fbf8d97a7ea81f48d0201d63ba39a3ee7e9f52683807d9e49488e9a0051f9127ece4555e14dc46b178a195a3e59c32658546e3955df82bc1188e3769d12879e5ecdd732fa03a2ef954b2f05b94a88";
 const Logo = getUrlFromImportPath("../../newDesignImages/homepage/logoIcon.svg");
 const Call = getUrlFromImportPath("../../newDesignImages/homepage/call.svg");
 const OldPhone = getUrlFromImportPath("../../newDesignImages/homepage/oldPhone.svg");
@@ -51,14 +46,7 @@ function ResponsiveHeader() {
   useEffect(() => {
     const fetchDisorderLocations = async () => {
       try {
-        const response = await fetch(
-          `${STRAPI_API_URL}/api/disorders?populate[disorder_locations][fields][0]=slug&populate[disorder_locations][fields][1]=title&_clientFetch=true&pagination[pageSize]=100`,
-          {
-            headers: {
-              Authorization: `Bearer ${STRAPI_TOKEN}`,
-            },
-          }
-        );
+        const response = await fetch("/api/disorder-content?view=menu");
         if (!response.ok) return;
         const json = await response.json();
         const map = {};

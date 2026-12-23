@@ -1,14 +1,10 @@
 import React, { useState, useRef, useEffect } from "react";
 import logo from "../../images/header/responsive_header_logo_1199.svg";
-import {
-  more,
-  hospitals,
-  services,
-  footer,
-  social,
-} from "./content.json";
+import content from "./content.json";
 import { Icon, Button, phone, booking } from "./ui";
 import ConditionsMenu from "./ConditionsMenu";
+
+const { more, hospitals, services, footer, social } = content;
 
 const menu = [
   ["Rehab", "/rehabilitation-services/alcohol-deaddiction-in-india/"],

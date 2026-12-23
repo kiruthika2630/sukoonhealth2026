@@ -3,8 +3,10 @@ import Centres from "../homeV22/Centres";
 import { Faq } from "../homeV22/Collections";
 import { Button, Icon, Rail, booking } from "../homeV22/ui";
 import { CONDITIONS_HERO_IMAGES } from "../../data/conditionsMasterPageContent";
-import { hero, intro, cards, knowledge, faqs } from "./content.json";
+import content from "./content.json";
 import "./landing.scss";
+
+const { hero, intro, cards, knowledge, faqs } = content;
 
 function Intro({ copy }) {
   return (

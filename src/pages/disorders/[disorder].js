@@ -10,36 +10,6 @@ import { graphql } from "gatsby";
 
 // API configuration
 const STRAPI_API_URL = process.env.GATSBY_STRAPI_API_URL || "https://api.sukoonhealth.com";
-const STRAPI_TOKEN = process.env.GATSBY_STRAPI_ACCESS_TOKEN || "8eef56e86a4d863a33d547da01f057e63aefc8853419a80e50412b127dc7ff2855ab2ad757ecc60952760f2c227609694c7fbf8d97a7ea81f48d0201d63ba39a3ee7e9f52683807d9e49488e9a0051f9127ece4555e14dc46b178a195a3e59c32658546e3955df82bc1188e3769d12879e5ecdd732fa03a2ef954b2f05b94a88";
-
-/** Strapi v5 rejects populate=deep — keep in sync with scripts/fetch-disorder-ssg-data.js */
-function buildDisorderClientQuery(slug) {
-  const params = new URLSearchParams();
-  params.set("filters[slug][$eq]", slug);
-  params.set("populate[disorder_locations][populate]", "*");
-  params.set("populate[knowledge_hub_blogs][populate][blogs][populate]", "*");
-  [
-    "disorder.disorder-banner",
-    "disorder.symptoms",
-    "disorder.disorder-conditions",
-    "disorder.disorder-videos",
-    "disorder.disorder-static-content",
-    "disorder.disorder-steps",
-    "disorder.disorder-support",
-    "disorder.disorder-amenities",
-    "disorder.disorder-unique",
-    "disorder.disorder-contact",
-    "disorder.disorder-testimonial",
-    "disorder.disorder-faqs",
-    "disorder.disorder-experts",
-  ].forEach((component) => {
-    params.set(
-      `populate[DisorderDynamicZones][on][${component}][populate]`,
-      "*"
-    );
-  });
-  return params;
-}
 
 // This is our dynamic treatment page component
 const DisorderPage = ({ params, pageContext }) => {
@@ -80,16 +50,8 @@ const DisorderPage = ({ params, pageContext }) => {
           return;
         }
 
-        const response = await fetch(
-          `${STRAPI_API_URL}/api/disorders?${buildDisorderClientQuery(
-            currentSlug
-          )}`,
-          {
-            headers: {
-              Authorization: `Bearer ${STRAPI_TOKEN}`,
-            },
-          }
-        );
+        const query = new URLSearchParams({ view: "disorder", slug: currentSlug });
+        const response = await fetch(`/api/disorder-content?${query}`);
 
         if (response.ok) {
           const data = await response.json();
